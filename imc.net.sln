@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "imc.net", "imc.net\imc.net.csproj", "{EDCF1419-BB7B-4D36-8D08-CE93D7D12676}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "imc.Gui", "imc.Gui\imc.Gui.csproj", "{1CDCAF0A-DE38-4156-B7E0-FC41A1BAD15A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{EDCF1419-BB7B-4D36-8D08-CE93D7D12676}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EDCF1419-BB7B-4D36-8D08-CE93D7D12676}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EDCF1419-BB7B-4D36-8D08-CE93D7D12676}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CDCAF0A-DE38-4156-B7E0-FC41A1BAD15A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CDCAF0A-DE38-4156-B7E0-FC41A1BAD15A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CDCAF0A-DE38-4156-B7E0-FC41A1BAD15A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CDCAF0A-DE38-4156-B7E0-FC41A1BAD15A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
