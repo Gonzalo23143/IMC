@@ -6,98 +6,97 @@
              Shell.BackgroundColor ="#512BD4"
              Shell.TitleColor="White">
     <ScrollView>
-    <VerticalStackLayout
-        Margin="24"
-        Spacing="24">
-        <Border
-            Stroke="LightGray"
-            Padding="26">
-            <VerticalStackLayout
-                Spacing="8">
-                <Label
-                    Text="Peso en kilogramos:"
-                    FontSize="Small">
-                </Label>
-                <Entry
-                    x:Name="PesoEntry"
-                    FontSize="Small">
-
-                </Entry>
-                <Label
-                    Text="Altura en metros"
-                     FontSize="Small">
-                </Label>
-                <Entry
-                    x:Name="AlturaEntry"
-                    FontSize="Small">
-
-                </Entry>
-            </VerticalStackLayout>
-        </Border>
-
-        <HorizontalStackLayout
-            HorizontalOptions="Center"
-            Spacing="30">
-
-
-            <Button
-                  Text="Calcular"
-                  Clicked="OnCalcularButtonClicked"
-                  FontSize="Small">
-
-            </Button>
-            <Button
-                   Text="Limpiar"
-                    Clicked="OnClearButton_Clicked"
-                    FontSize="Small"    >
-
-            </Button>
-
-
-        </HorizontalStackLayout>
-
-        <Border
-            Stroke="LightGray"
-            Padding="16">
-            <Border.StrokeShape>
-                <RoundRectangle CornerRadius="10"></RoundRectangle>
-            </Border.StrokeShape>
+        <VerticalStackLayout
+            Margin="24"
+            Spacing="24">
+            <Border
+                Stroke="LightGray"
+                Padding="26">
                     <VerticalStackLayout
-                Spacing="4">
-                <Label
-                    Text="El indice de maso corporal de la persona es:"
-                    FontSize="Small">
-                    
-                </Label>
-                <Label
-                    Text="25"
-                    FontSize="Medium"
-                    HorizontalOptions="Center"
-                    FontAttributes="Bold"
-                    x:Name="ImcLabel">
+                Spacing="8">
+                    <Label
+                        Text="Peso en kilogramos:"
+                        FontSize="Small">
+                    </Label>
+                    <Entry
+                        x:Name="PesoEntry"
+                        FontSize="Small">
 
-                </Label>
-                <Label
-                     Text="La salud nutricional de las personas es:"
-                     FontSize="Small">
-                    
+                    </Entry>
+                    <Label
+                        Text="Altura en metros"
+                         FontSize="Small">
+                    </Label>
+                    <Entry
+                        x:Name="AlturaEntry"
+                        FontSize="Small">
 
-                </Label>
-                <Label
+                    </Entry>
+                </VerticalStackLayout>
+            </Border>
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="30">
+
+
+                <Button
+                      Text="Calcular"
+                      Clicked="OnCalcularButtonClicked"
+                      FontSize="Small">
+
+                </Button>
+                <Button
+                        Text="Limpiar"
+                        Clicked="OnClearButton_Clicked"
+                        FontSize="Small"    >
+                </Button>
+
+
+            </HorizontalStackLayout>
+
+            <Border
+                Stroke="LightGray"
+                Padding="16">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"></RoundRectangle>
+                </Border.StrokeShape>
+                <VerticalStackLayout
+                    Spacing="4">
+                    <Label
+                        Text="El indice de maso corporal de la persona es:"
+                        FontSize="Small">
+
+                    </Label>
+                    <Label
+                        Text="25"
+                        FontSize="Medium"
+                        HorizontalOptions="Center"
+                        FontAttributes="Bold"
+                        x:Name="ImcLabel">
+
+                    </Label>
+                    <Label
+                        Text="La salud nutricional de las personas es:"
+                        FontSize="Small">
+
+
+                    </Label>
+                    <Label
                     Text="Peso normal"
-                    FontSize="Medium"
-                    HorizontalOptions="Center"
-                    FontAttributes="Bold"
-                    x:Name="SituacionNutricionalLabel">
+                        FontSize="Medium"
+                        HorizontalOptions="Center"
+                        FontAttributes="Bold"
+                        x:Name="SituacionNutricionalLabel">
 
-                </Label>
+                    </Label>
 
-            </VerticalStackLayout>
-        </Border>
-        
+                </VerticalStackLayout>
+            </Border>
 
 
-    </VerticalStackLayout>
+
+        </VerticalStackLayout>
     </ScrollView>
 
 

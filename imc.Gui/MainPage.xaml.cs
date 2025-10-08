@@ -7,10 +7,7 @@
         public MainPage()
         {
             InitializeComponent();
-            PesoEntry.Text = string.Empty;
-            AlturaEntry.Text = string.Empty;
-            ImcLabel.Text = string.Empty;
-            SituacionNutricionalLabel.Text = string.Empty;
+            Limpiarinformacion();
         }
 
         private void OnCalcularButtonClicked(object sender, EventArgs e)
@@ -23,6 +20,11 @@
         }
 
         private void OnClearButton_Clicked(object sender, EventArgs e)
+        {
+            Limpiarinformacion();
+        }
+
+        private void Limpiarinformacion()
         {
             PesoEntry.Text = string.Empty;
             AlturaEntry.Text = string.Empty;
