@@ -15,7 +15,7 @@ namespace imc.net
             double Peso = Convert.ToDouble(Console.ReadLine());
             Console.WriteLine("Ingresa tu altura (M)");
             double altura = Convert.ToDouble(Console.ReadLine());
-            switch (Imc(Peso, altura))
+                switch (Imc(Peso, altura))
             {
                 case 1:
                     Console.WriteLine("Bajo peso");
