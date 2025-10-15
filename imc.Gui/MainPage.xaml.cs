@@ -1,4 +1,6 @@
-﻿namespace imc.Gui
+﻿using imd.Model;
+
+namespace imc.Gui
 {
     public partial class MainPage : ContentPage
     {
@@ -14,9 +16,10 @@
         {
             decimal peso = Convert.ToDecimal(PesoEntry.Text);
             decimal altura = Convert.ToDecimal(AlturaEntry.Text);
-            decimal IMC = IndiceDeMasaCorporal(peso, altura);
+            decimal IMC = IndiceDeMasaCorporalLib.IndiceDeMasaCorporal(peso, altura);
             ImcLabel.Text = IMC.ToString("G6");
-            SituacionNutricionalLabel.Text = DetEstSal(IMC);
+
+            SituacionNutricionalLabel.Text = IndiceDeMasaCorporalLib.DetEstSal(IMC);
         }
 
         private void OnClearButton_Clicked(object sender, EventArgs e)
@@ -32,32 +35,7 @@
             SituacionNutricionalLabel.Text = string.Empty;
         }
 
-        private decimal IndiceDeMasaCorporal(decimal peso, decimal estatura)
-        {
-            return peso / (estatura * estatura);
-        }
-        private string DetEstSal(decimal imc)
-        {
-            if (imc < 18.25m)
-            {
-                return "Peso bajo";
-            }
-            if (imc < 25m)
-            {
-                return "Peso normal";
-            }
-            if (imc < 30m)
-            {
-                return "Sobrepeso";
-            }
-            if (imc < 40m)
-            {
-                return "Obesidad";
-            }
-
-            return "SUPERSOBREPESO";
-
-        }
+    }
 
     }
-}
+
